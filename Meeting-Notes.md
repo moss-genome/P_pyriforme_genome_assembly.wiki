@@ -8,8 +8,6 @@
 - BUSCO after medaka polishing against viridiplantae: C:65.9%[S:51.5%,D:14.4%],F:5.2%,M:28.9%,n:425
 - [x] BUSCO running for the shasta assembly
 
-Possible solutions- may be contaminants? python errors? 
-
 **25th January Update**
 - [ ] medaka polishing of the shasta assembly
 - [ ] BUSCO running for the shasta assembly
