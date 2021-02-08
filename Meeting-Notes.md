@@ -1,5 +1,14 @@
-Welcome to the P_pyriforme_genome_assembly wiki!
+[Initial Stats before Sequencing](https://docs.google.com/spreadsheets/u/1/d/1cM6nhRrUKnQcvcTmS2nZ1lNUeYKa9WHmS3UbRELYxeI/edit?usp=drive_web&ouid=103815885618833534680)
+[Centrifuge Stats](https://docs.google.com/spreadsheets/u/1/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit?usp=drive_web&ouid=103815885618833534680)
+[Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
+**8th February Update**
+- [ ] medaka polishing of the shasta assembly
+BUSCO before medaka polishing against viridiplantae: C:60.0%[S:46.8%,D:13.2%],F:7.1%,M:32.9%,n:425
+BUSCO after medaka polishing against viridiplantae: C:65.9%[S:51.5%,D:14.4%],F:5.2%,M:28.9%,n:425
+- [ ] BUSCO running for the shasta assembly
+
+Possible solutions- may be contaminants? python errors? 
 
 **25th January Update**
 - [ ] medaka polishing of the shasta assembly
