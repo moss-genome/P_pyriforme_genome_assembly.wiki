@@ -3,10 +3,10 @@
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
 **8th February Update**
-- [*] medaka polishing of the shasta assembly
+- [x] medaka polishing of the shasta assembly
 - BUSCO before medaka polishing against viridiplantae: C:60.0%[S:46.8%,D:13.2%],F:7.1%,M:32.9%,n:425
 - BUSCO after medaka polishing against viridiplantae: C:65.9%[S:51.5%,D:14.4%],F:5.2%,M:28.9%,n:425
-- [*] BUSCO running for the shasta assembly
+- [x] BUSCO running for the shasta assembly
 
 Possible solutions- may be contaminants? python errors? 
 
