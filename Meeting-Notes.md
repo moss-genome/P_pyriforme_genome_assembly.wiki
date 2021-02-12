@@ -17,5 +17,5 @@ Possible solutions- may be contaminants? python errors?
 
 **11th February Update**
 - [ ] Run Flye with one version older
-- [ ] Run Flye using only the full nanopore run (excluding the flongle data)
+- [x] Run Flye using only the full nanopore run (excluding the flongle data)
 - [ ] Run Flye using SeqIds that are more standard 
