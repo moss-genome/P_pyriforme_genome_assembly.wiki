@@ -19,3 +19,7 @@ Possible solutions- may be contaminants? python errors?
 - [ ] Run Flye with one version older
 - [x] Run Flye using only the full nanopore run (excluding the flongle data)
 - [ ] Run Flye using SeqIds that are more standard 
+
+**14th February Update**
+- [x] Run Flye using only the full nanopore run (excluding the flongle data)
+Results in a new error message. Error file [here](https://docs.google.com/document/d/1oPEs3NoWKdqqQg1PMPTYGtvmIZQBaaf8Uw_SRc23WjE/edit)
