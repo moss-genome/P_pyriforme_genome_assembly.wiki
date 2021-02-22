@@ -18,7 +18,7 @@
 Results in a new error message. Error file [here](https://docs.google.com/document/d/1oPEs3NoWKdqqQg1PMPTYGtvmIZQBaaf8Uw_SRc23WjE/edit)
 
 **11th February Update**
-- [ ] Run Flye with one version older
+- [x] Run Flye with one version older
 - [x] Run Flye using only the full nanopore run (excluding the flongle data)
 - [ ] Run Flye using SeqIds that are more standard 
 
