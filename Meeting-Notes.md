@@ -6,18 +6,18 @@
 - [x] Ran flye versions 2.4.2, 2.5 and 2.8 with flongle+promethion runs
 Error message: Duplicate IDs
 
-`[2021-02-21 11:20:52] DEBUG: Running with minimum overlap 5000
-[2021-02-21 11:20:52] DEBUG: Metagenome mode: N
-[2021-02-21 11:20:52] INFO: Reading sequences
-[2021-02-21 11:28:02] ERROR: The input contain reads with duplicated IDs. Make sure all reads have unique IDs and restart. The first problematic ID was: bd4ee7bf-ada1-49db-bd5b-919fdf8cd44f
------------End assembly log------------
-[2021-02-21 11:28:10] root: ERROR: Command '['flye-assemble', '--reads', '/projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/centrifuge/ppyriforme_all_reads.fastq', '--out-asm', '/projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/flye/flye_2.5/00-assembly/draft_assembly.fasta', '--genome-size', '550000000', '--config', '/isg/shared/apps/flye/2.5/Flye/flye/config/bin_cfg/asm_raw_reads.cfg', '--log', '/projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/flye/flye_2.5/flye.log', '--threads', '20', '--min-ovlp', '5000', '--kmer', '17']' returned non-zero exit status 1`
+`[2021-02-21 11:20:52] DEBUG: Running with minimum overlap 5000`
+`[2021-02-21 11:20:52] DEBUG: Metagenome mode: N`
+`[2021-02-21 11:20:52] INFO: Reading sequences`
+`[2021-02-21 11:28:02] ERROR: The input contain reads with duplicated IDs. Make sure all reads have unique IDs and restart. The first problematic ID was: bd4ee7bf-ada1-49db-bd5b-919fdf8cd44f`
+`-----------End assembly log------------`
+`[2021-02-21 11:28:10] root: ERROR: Command '['flye-assemble', '--reads', '/projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/centrifuge/ppyriforme_all_reads.fastq', '--out-asm', '/projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/flye/flye_2.5/00-assembly/draft_assembly.fasta', '--genome-size', '550000000', '--config', '/isg/shared/apps/flye/2.5/Flye/flye/config/bin_cfg/asm_raw_reads.cfg', '--log', '/projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/flye/flye_2.5/flye.log', '--threads', '20', '--min-ovlp', '5000', '--kmer', '17']' returned non-zero exit status 1`
 
 - [x] Ran flye versions 2.4.2, 2.5, and 2.8 with promethion runs
 Error message: Not able to open input files (?) I used chmod 775, and tried chmod a+rw!
-`[2021-02-22 07:40:18] root: INFO: Starting Flye 2.5-release
-[2021-02-22 07:40:18] root: DEBUG: Cmd: /isg/shared/apps/flye/2.5/Flye/bin/flye --nano-raw /projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/centrifuge/abv_fungi_unclassified_reads_from_centrifuge/2020NOV11_Goffinet_3798A_PAG01750_all_unclassified.fastq --out-dir flye_2.5 --threads 20 --genome-size 550m
-[2021-02-22 07:40:18] root: ERROR: Can't open /projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/centrifuge/abv_fungi_unclassified_reads_from_centrifuge/2020NOV11_Goffinet_3798A_PAG01750_all_unclassified.fastq`
+`[2021-02-22 07:40:18] root: INFO: Starting Flye 2.5-release`
+`[2021-02-22 07:40:18] root: DEBUG: Cmd: /isg/shared/apps/flye/2.5/Flye/bin/flye --nano-raw /projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/centrifuge/abv_fungi_unclassified_reads_from_centrifuge/2020NOV11_Goffinet_3798A_PAG01750_all_unclassified.fastq --out-dir flye_2.5 --threads 20 --genome-size 550m`
+`[2021-02-22 07:40:18] root: ERROR: Can't open /projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/centrifuge/abv_fungi_unclassified_reads_from_centrifuge/2020NOV11_Goffinet_3798A_PAG01750_all_unclassified.fastq`
 
 **14th February Update**
 - [x] Run Flye using only the full nanopore run (excluding the flongle data)
