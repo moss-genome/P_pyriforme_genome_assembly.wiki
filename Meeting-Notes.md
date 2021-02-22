@@ -13,6 +13,11 @@
 
 > ``[2021-02-22 07:40:18] root: ERROR: Can't open /projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/centrifuge/abv_fungi_unclassified_reads_from_centrifuge/2020NOV11_Goffinet_3798A_PAG01750_all_unclassified.fastq``
 
+- [ ] nanoplot on unclassified fastq
+- [ ] check with the newest flye version
+- [ ] use --debug flag
+
+
 **14th February Update**
 - [x] Run Flye using only the full nanopore run (excluding the flongle data)
 Results in a new error message. Error file [here](https://docs.google.com/document/d/1oPEs3NoWKdqqQg1PMPTYGtvmIZQBaaf8Uw_SRc23WjE/edit)
