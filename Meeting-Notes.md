@@ -4,14 +4,14 @@
 
 **22nd February Update**
 - [x] Ran flye versions 2.4.2, 2.5 and 2.8 with flongle+promethion runs
-Error message: Duplicate IDs
+> Error message: Duplicate IDs
 
-``[2021-02-21 11:28:02] ERROR: The input contain reads with duplicated IDs. Make sure all reads have unique IDs and restart. The first problematic ID was: bd4ee7bf-ada1-49db-bd5b-919fdf8cd44f``
+> ``[2021-02-21 11:28:02] ERROR: The input contain reads with duplicated IDs. Make sure all reads have unique IDs and restart. The first problematic ID was: bd4ee7bf-ada1-49db-bd5b-919fdf8cd44f``
 
 - [x] Ran flye versions 2.4.2, 2.5, and 2.8 with promethion runs
-Error message: Not able to open input files (?) I used chmod 775, and tried chmod a+rw!
+> Error message: Not able to open input files (?) I used chmod 775, and tried chmod a+rw!
 
-``[2021-02-22 07:40:18] root: ERROR: Can't open /projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/centrifuge/abv_fungi_unclassified_reads_from_centrifuge/2020NOV11_Goffinet_3798A_PAG01750_all_unclassified.fastq``
+> ``[2021-02-22 07:40:18] root: ERROR: Can't open /projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/centrifuge/abv_fungi_unclassified_reads_from_centrifuge/2020NOV11_Goffinet_3798A_PAG01750_all_unclassified.fastq``
 
 **14th February Update**
 - [x] Run Flye using only the full nanopore run (excluding the flongle data)
