@@ -2,6 +2,17 @@
 - [Centrifuge Stats](https://docs.google.com/spreadsheets/u/1/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit?usp=drive_web&ouid=103815885618833534680)
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
+**1st March Update**
+- [x] Flye version 2.4.2 was successful with Promethion
+
+*Things to do*
+- [ ] do the polishing with flye, use flongle header names that Niki made
+- [ ] run it again with the newest version of flye
+- [ ] compare to shasta BUSCO, QUAST
+- [ ] align back to the genome (minimap)
+- [ ] check BUSCO for duplications
+
+
 **22nd February Update**
 - [x] Ran flye versions 2.4.2, 2.5 and 2.8 with flongle+promethion runs
 > Error message: Duplicate IDs
@@ -16,7 +27,6 @@
 - [ ] nanoplot on unclassified fastq
 - [ ] check with the newest flye version
 - [ ] use --debug flag
-
 
 **14th February Update**
 - [x] Run Flye using only the full nanopore run (excluding the flongle data)
