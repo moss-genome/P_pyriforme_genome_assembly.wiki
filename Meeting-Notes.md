@@ -4,7 +4,9 @@
 
 **14 March Update**
 - [x] Flye 2.7 was successful with nanopore data without flongle data. 
-- [x] Quast results for 2.7 available [here] https://docs.google.com/document/d/1Atupo175RKeSGnYZIgomzaPDorSMHvy5RcG-eP7waMg/edit
+- [x] Quast results for 2.7 available [here] (https://docs.google.com/document/d/1Atupo175RKeSGnYZIgomzaPDorSMHvy5RcG-eP7waMg/edit)
+
+
 **1st March Update**
 - [x] Flye version 2.4.2 was successful with Promethion
 
