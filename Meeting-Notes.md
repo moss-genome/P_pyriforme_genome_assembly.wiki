@@ -5,6 +5,58 @@
 **14 March Update**
 - [x] Flye 2.7 was successful with nanopore data without flongle data. 
 - [x] Quast results for 2.7 available [here](https://docs.google.com/document/d/1Atupo175RKeSGnYZIgomzaPDorSMHvy5RcG-eP7waMg/edit)
+- [x] BUSCO results for flye 2.4.2: `C:78.1%[S:62.4%,D:15.7%],F:15.7%,M:6.2%,n:255 (euk)`
+- [x] BUSCO results for flye 2.4.2: `C:68.7%[S:52.0%,D:16.7%],F:11.5%,M:19.8%,n:425(viridi)`
+- [x] QUAST results: 
+
+
+***
+
+`Assembly                    assembly`
+
+`# contigs (>= 0 bp)         29328`
+
+`# contigs (>= 1000 bp)      29189`
+
+`# contigs (>= 5000 bp)      28840`
+
+`# contigs (>= 10000 bp)     27704`
+
+`# contigs (>= 25000 bp)     24149`
+
+`# contigs (>= 50000 bp)     15077`
+
+`Total length (>= 0 bp)      2184453503`
+
+`Total length (>= 1000 bp)   2184358930`
+
+`Total length (>= 5000 bp)   2183365246`
+
+`Total length (>= 10000 bp)  2174783735`
+
+`Total length (>= 25000 bp)  2111304240`
+
+`Total length (>= 50000 bp)  1770575041`
+
+`# contigs                   29309`
+
+`Largest contig              7196962`
+
+`Total length                2184446541`
+
+`GC (%)                      45.84`
+
+`N50                         96880`
+
+`N75                         57623`
+
+`L50                         5217`
+
+`L75                         12618`
+
+`# N's per 100 kbp           0.06`
+
+***
 
 
 **1st March Update**
