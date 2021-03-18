@@ -1,7 +1,8 @@
 - [Initial Stats before Sequencing- Flongle data](https://docs.google.com/spreadsheets/u/1/d/1cM6nhRrUKnQcvcTmS2nZ1lNUeYKa9WHmS3UbRELYxeI/edit?usp=drive_web&ouid=103815885618833534680)
 - [Centrifuge Stats](https://docs.google.com/spreadsheets/u/1/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit?usp=drive_web&ouid=103815885618833534680)
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
-
+**18 March Update**
+- [x] Busco results with viridi for Flye 2.7 are not good: C:9.4%[S:8.9%,D:0.5%],F:21.6%,M:69.0%,n:425
 **14 March Update**
 - [x] Flye 2.7 was successful with nanopore data without flongle data. 
 - [x] Quast results for 2.7 available [here](https://docs.google.com/document/d/1Atupo175RKeSGnYZIgomzaPDorSMHvy5RcG-eP7waMg/edit)
