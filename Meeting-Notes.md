@@ -2,6 +2,16 @@
 - [Centrifuge Stats](https://docs.google.com/spreadsheets/u/1/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit?usp=drive_web&ouid=103815885618833534680)
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
+**22nd March Update**
+- There was confusion between input files for the flye runs. We figured out what the two input files were, and changed the flye runs accordingly. This would most likely be the reason behind the varied statistics on the different flye runs. 
+- Renamed and performed nanoplot on another centrifuge run
+- Currently running
+> Flye 2.4 + promethion
+> Flye 2.8.3 + promethion + flongle
+> Flye 2.8.3 + promethion + meta
+> Flye 2.8.3 + promethion + flongle + meta
+- The Shasta assembly was run with promethion input, which could explain why this didn't end in an error of duplicate IDs, and had good/reasonable assembly
+- Why/How did the flye assemblies get an inflated genome size as a result of adding flongle reads?
 
 **18 March Update**
 - [x] Busco results with viridi for Flye 2.7 are not good: C:9.4%[S:8.9%,D:0.5%],F:21.6%,M:69.0%,n:425
