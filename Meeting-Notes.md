@@ -6,10 +6,15 @@
 - There was confusion between input files for the flye runs. We figured out what the two input files were, and changed the flye runs accordingly. This would most likely be the reason behind the varied statistics on the different flye runs. 
 - Renamed and performed nanoplot on another centrifuge run
 - Currently running
-> Flye 2.4 + promethion
-> Flye 2.8.3 + promethion + flongle
-> Flye 2.8.3 + promethion + meta
-> Flye 2.8.3 + promethion + flongle + meta
+
+    1. Flye 2.4 + promethion
+
+    2. Flye 2.8.3 + promethion + flongle
+
+    3. Flye 2.8.3 + promethion + meta
+
+    4. Flye 2.8.3 + promethion + flongle + meta
+
 - The Shasta assembly was run with promethion input, which could explain why this didn't end in an error of duplicate IDs, and had good/reasonable assembly
 - Why/How did the flye assemblies get an inflated genome size as a result of adding flongle reads?
 
