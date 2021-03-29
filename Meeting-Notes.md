@@ -2,6 +2,16 @@
 - [Centrifuge Stats](https://docs.google.com/spreadsheets/u/1/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit?usp=drive_web&ouid=103815885618833534680)
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
+**29th March**
+
+1. Flye 2.4.2- genome size: 2178938013 (Quast); busco: C:81.9%[S:63.9%,D:18.0%],F:12.2%,M:5.9%,n:255 (eukaryota)
+2. Flye 2.8- genome size: 2246771060; busco:  C:98.4%[S:60.8%,D:37.6%],F:1.2%,M:0.4%,n:255
+3. Flye 2.8, promethion, meta- ran into a memory error, rerunning currently with himem
+4. Flye 2.8, promethion+flongle (separate reads), meta- no contigs formed, error message says: “please check if the read type and genome size parameters are correct”
+
+In comparison, quast analysis on the Shasta run with just promethion reads: 507886931
+
+
 **22nd March Update**
 - There was confusion between input files for the flye runs. We figured out what the two input files were, and changed the flye runs accordingly. This would most likely be the reason behind the varied statistics on the different flye runs. 
 - Renamed and performed nanoplot on another centrifuge run
