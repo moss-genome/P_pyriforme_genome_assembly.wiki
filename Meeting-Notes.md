@@ -2,6 +2,20 @@
 - [Centrifuge Stats](https://docs.google.com/spreadsheets/u/1/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit?usp=drive_web&ouid=103815885618833534680)
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
+**5th April**
+- [Nanoplot on unclassified reads](https://docs.google.com/spreadsheets/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit#gid=1486835272)
+
+Genome size | Coverage 
+-- | --
+500Mb	| 82X 
+1Gb |	41X 
+1.5Gb	|27X
+2Gb	|20X
+
+- BUSCO not running on flye_2.4
+- Medaka running on flye_2.8
+
+
 **29th March**
 
 1. Flye 2.4.2- genome size: 2178938013 (Quast); busco: C:81.9%[S:63.9%,D:18.0%],F:12.2%,M:5.9%,n:255 (eukaryota)
