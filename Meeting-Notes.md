@@ -3,7 +3,7 @@
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
 **5th April**
-- Quast comparison of flye 2.4.2 and 2.8 [Quast](file:///C:/Users/Home/Downloads/icarus.html)
+- (Quast comparison of flye 2.4.2 and 2.8)(https://drive.google.com/drive/u/0/folders/1q1vVv60VGKPy6rOcbSxf_pC56v62vlqX)
 - [Nanoplot on unclassified reads](https://docs.google.com/spreadsheets/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit#gid=1486835272)
 
 Genome size | Coverage 
