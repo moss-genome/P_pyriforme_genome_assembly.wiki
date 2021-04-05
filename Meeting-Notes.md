@@ -4,6 +4,16 @@
 
 **5th April**
 - [Quast comparison of flye 2.4.2 and 2.8](https://drive.google.com/drive/u/0/folders/1q1vVv60VGKPy6rOcbSxf_pC56v62vlqX)
+
+- Busco for flye 2.4.2 results:
+        C:69.2%[S:54.8%,D:14.4%],F:12.9%,M:17.9%,n:425
+        294     Complete BUSCOs (C)
+        233     Complete and single-copy BUSCOs (S)
+        61      Complete and duplicated BUSCOs (D)
+        55      Fragmented BUSCOs (F)
+        76      Missing BUSCOs (M)
+        425     Total BUSCO groups searched
+
 - [Nanoplot on unclassified reads](https://docs.google.com/spreadsheets/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit#gid=1486835272)
 
 Total number of bases: 41,304,195,499
