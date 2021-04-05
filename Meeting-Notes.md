@@ -15,9 +15,9 @@ Genome size | Coverage
 1.5Gb	|27X
 2Gb	|20X
 
-- BUSCO not running on flye_2.4
+- BUSCO - unexpected errors?
 - Medaka running on flye_2.8
-
+- minimap running (for flye, flongle reads matched 99.6%, waiting on others)
 
 **29th March**
 
