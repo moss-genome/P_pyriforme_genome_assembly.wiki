@@ -2,6 +2,22 @@
 - [Centrifuge Stats](https://docs.google.com/spreadsheets/u/1/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit?usp=drive_web&ouid=103815885618833534680)
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
+**12th April**
+- BUSCO of flye 2.8: 
+1. Eukaryota: C:98.4%[S:60.8%,D:37.6%],F:1.2%,M:0.4%,n:255
+2. Viriplantae: C:88.9%[S:60.7%,D:28.2%],F:2.4%,M:8.7%,n:425
+- Medaka polishing:
+1. Eukaryota: C:99.2%[S:58.0%,D:41.2%],F:0.8%,M:0.0%,n:255
+2. Viridiplantae: C:87.5%[S:58.6%,D:28.9%],F:3.5%,M:9.0%,n:425
+- Minimap results
+
+Assembler | Input reads | Alignment rate
+-- | -- | --
+Flye | Flongle | 99.69 %
+Flye | Promethion | truncated file
+Shasta | Promethion | 95.23 %
+Shasta | Flongle | truncated file
+
 **5th April**
 - [Quast comparison of flye 2.4.2 and 2.8](https://drive.google.com/drive/u/0/folders/1q1vVv60VGKPy6rOcbSxf_pC56v62vlqX)
 
