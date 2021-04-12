@@ -3,6 +3,14 @@
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
 **12th April**
+
+- Quast comparison of Flye_2.4.2 and Flye_2.8:
+1. [executable file](https://docs.google.com/document/d/1xWNStzQdzgL_h4GJnhco14o16382x1eKSWoEFt65ONQ/edit)
+2. [.out file](https://docs.google.com/document/d/1MEiITAhRbrlFLkBK28Emo8tQgZ0yfzSK9hDTeyOa_ko/edit)
+3. [report.txt](https://docs.google.com/document/d/1SvUFTiV4buoqheyGntxg1EwaRYWD_-I8w--aq8_1Ef0/edit)
+4. all output /projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/flye/promethion_only/quast_flye_2.4.2_and_2.8/quast_comparison3
+
+
 - BUSCO of flye 2.8: 
 1. Eukaryota: C:98.4%[S:60.8%,D:37.6%],F:1.2%,M:0.4%,n:255
 2. Viriplantae: C:88.9%[S:60.7%,D:28.2%],F:2.4%,M:8.7%,n:425
