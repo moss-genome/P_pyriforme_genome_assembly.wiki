@@ -15,8 +15,8 @@ Assembler | Input reads | Alignment rate
 -- | -- | --
 Flye | Flongle | 99.69 %
 Flye | Promethion | truncated file
-Shasta | Promethion | 95.23 %
-Shasta | Flongle | truncated file
+Shasta | Promethion | truncated file
+Shasta | Flongle | 95.23 %
 
 **5th April**
 - [Quast comparison of flye 2.4.2 and 2.8](https://drive.google.com/drive/u/0/folders/1q1vVv60VGKPy6rOcbSxf_pC56v62vlqX)
