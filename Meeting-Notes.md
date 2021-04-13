@@ -10,6 +10,9 @@
 3. [report.txt](https://docs.google.com/document/d/1SvUFTiV4buoqheyGntxg1EwaRYWD_-I8w--aq8_1Ef0/edit)
 4. all output /projects/EBP/Wegrzyn/Moss/ppyriforme/assembly/flye/promethion_only/quast_flye_2.4.2_and_2.8/quast_comparison3
 
+- Quast comparison of Flye_2.4.2  and Flye_2.8 with 'conserved-genes-finding' flag
+1. [executable file](https://docs.google.com/document/d/1pV6ofHsPMqiqJFeZzA4tMmRTOfU6C-jEFoHUAD-iGSo/edit)
+2. [.out file](https://docs.google.com/document/d/1M4PuY742JEnpc7Y7ihzJGosZOzrT092dAFASClrm41c/edit)
 
 - BUSCO of flye 2.8: 
 1. Eukaryota: C:98.4%[S:60.8%,D:37.6%],F:1.2%,M:0.4%,n:255
