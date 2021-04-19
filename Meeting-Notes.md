@@ -2,6 +2,13 @@
 - [Centrifuge Stats](https://docs.google.com/spreadsheets/u/1/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit?usp=drive_web&ouid=103815885618833534680)
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
+**18th April**
+
+- The raw reads don't map to flye/shasta+promethion reads
+- Ran a QC check on the unclassified centrifuge output 
+[Centrifuge stat](https://docs.google.com/spreadsheets/d/1dP9y-3flTyNhfmaKZOK45OC5iAiRfZo9EIfqhqbUwi8/edit?usp=sharing)
+- BUSCO 5 running on unclassified output
+
 **12th April**
 
 - Quast comparison of Flye_2.4.2 and Flye_2.8:
