@@ -2,6 +2,25 @@
 - [Centrifuge Stats](https://docs.google.com/spreadsheets/u/1/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit?usp=drive_web&ouid=103815885618833534680)
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
+**26th April**
+- Re-running minimap and samtools- problem with these, not the raw reads (currently running!)
+- Centrifuge before and after reports are the same- re-ran shasta with this input, BUSCO score before polishing is C:59.5%[S:47.5%,D:12.0%],F:8.5%,M:32.0%,n:425
+- Ran redbean(wtdbg2), got ~1Gb as assembly size
+- Running flye with additional polishing
+
+From the [Flye manual](https://github.com/fenderglass/Flye)
+
+`Flye 2.8 release (04 Aug 2020)`
+
+`Improvements in contiguity and speed for PacBio HiFi mode
+Using the --meta k-mer selection strategy in isolate assemblies as well. This strategy is more robust to drops in coverage/contamination and reqires less memory
+1.5-2x RAM footprint reduction for large assemblies (e.g. human ONT assembly now uses 400-500 Gb)
+Genome size parameter is no longer required (it is still needed for downsampling though --asm-coverage)
+Flye now can occasionally use overlaps shorter than "minOverlap" parameter to close disjointig gaps
+Various improvements and bugfixes`
+
+Looking at this, I think the meta flag is to just make it more robust in assembly, but not bin potential contaminants.
+
 **18th April**
 
 - The raw reads don't map to flye/shasta+promethion reads
