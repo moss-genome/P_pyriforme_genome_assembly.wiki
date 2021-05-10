@@ -2,6 +2,13 @@
 - [Centrifuge Stats](https://docs.google.com/spreadsheets/u/1/d/11go67Dql56dhhBo1JlUH7nulwTDp2iDw1IhnIql3CwQ/edit?usp=drive_web&ouid=103815885618833534680)
 - [Assembly Stats](https://docs.google.com/spreadsheets/d/18px8Unlwzny7Mnu992Y85ujnlOxSAIqyKWWtMOivWUA/edit#gid=0)
 
+**10th April**
+- Good news on the promethion run!
+- Working with minimap as we wait for the other runs (short+long reads)
+1. incorporated changes in the command line script while running minimap2 for ont reads
+2. I was still running into the truncated file error: would use --bam-fix work from [here](https://github.com/philres/ngmlr/issues/75)?
+
+
 **26th April**
 - Re-running minimap and samtools- problem with these, not the raw reads (currently running!)
 - Centrifuge before and after reports are the same- re-ran shasta with this input, BUSCO score before polishing is C:59.5%[S:47.5%,D:12.0%],F:8.5%,M:32.0%,n:425
