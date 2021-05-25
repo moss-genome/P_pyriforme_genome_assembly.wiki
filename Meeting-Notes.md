@@ -1,6 +1,6 @@
 **25th May**
 - updated git
-- first centrifuge run on 14813
+- first centrifuge run on 14813 [link](https://docs.google.com/spreadsheets/d/1UXej1TpQt0CWniMv8EHpsC5AXMeVzUHcoRjtWJMRFyg/edit?usp=sharing)
 
 **10th April**
 - Good news on the promethion run!
